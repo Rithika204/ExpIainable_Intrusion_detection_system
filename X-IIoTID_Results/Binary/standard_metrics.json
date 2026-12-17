@@ -1,0 +1,84 @@
+{
+  "dataset": "X-IIoTID dataset.csv",
+  "label_column": "class3",
+  "training_sample_rows": 80000,
+  "held_out_test_rows": 16000,
+  "features_used": 25,
+  "binary_attack_vs_normal": {
+    "accuracy": 0.9855625,
+    "precision": 0.9975662866658127,
+    "recall": 0.9735,
+    "f1": 0.9853862212943633,
+    "auc": 0.998582203125
+  },
+  "multiclass_all_labels": {
+    "accuracy": 0.9855625,
+    "macro_precision": 0.9858452695382036,
+    "macro_recall": 0.9855625,
+    "macro_f1": 0.9855603989816472,
+    "weighted_precision": 0.9858452695382036,
+    "weighted_recall": 0.9855625,
+    "weighted_f1": 0.9855603989816472,
+    "macro_auc_ovr": null,
+    "weighted_auc_ovr": null
+  },
+  "per_class_report": {
+    "Attack": {
+      "precision": 0.9975662866658127,
+      "recall": 0.9735,
+      "f1-score": 0.9853862212943633,
+      "support": 8000.0
+    },
+    "Normal": {
+      "precision": 0.9741242524105944,
+      "recall": 0.997625,
+      "f1-score": 0.985734576668931,
+      "support": 8000.0
+    },
+    "accuracy": 0.9855625,
+    "macro avg": {
+      "precision": 0.9858452695382036,
+      "recall": 0.9855625,
+      "f1-score": 0.9855603989816472,
+      "support": 16000.0
+    },
+    "weighted avg": {
+      "precision": 0.9858452695382036,
+      "recall": 0.9855625,
+      "f1-score": 0.9855603989816472,
+      "support": 16000.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Attack",
+      "Normal"
+    ],
+    "counts": [
+      [
+        7788,
+        212
+      ],
+      [
+        19,
+        7981
+      ]
+    ]
+  },
+  "normalized_confusion_matrix": {
+    "labels": [
+      "Attack",
+      "Normal"
+    ],
+    "percentages": [
+      [
+        0.9735,
+        0.0265
+      ],
+      [
+        0.002375,
+        0.997625
+      ]
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "train_rows": 125588,
+  "test_rows": 31398,
+  "stage1_threshold": 0.25,
+  "stage1_cv_f1_training": 0.9810821512589384,
+  "stage1_test_accuracy": 0.9656029046436079,
+  "stage1_test_f1": 0.9798845222574036,
+  "stage2_test_accuracy": 0.769914839098651,
+  "stage2_test_macro_f1": 0.7446110204131845,
+  "end_to_end_macro_f1": 0.7457857238212631
+}
